@@ -1,46 +1,49 @@
 
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
-import path from 'path';
 
-dotenv.config({ path: path.join(__dirname, '../../.env') });
+dotenv.config();
 
-const DB_URI = process.env.DB_URI || 'mongodb://localhost:27017/pointznest';
-
-async function diagnose() {
+const connectDB = async () => {
     try {
-        console.log('Connecting to:', DB_URI);
-        await mongoose.connect(DB_URI);
-        console.log('Connected.');
+        const mongoURI =
+            process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/pointznest';
 
-        const db = mongoose.connection.db;
-        const collections = await db.listCollections().toArray();
-        console.log('Collections:', collections.map(c => c.name));
+        await mongoose.connect(mongoURI);
+        console.log('✅ MongoDB Connected to pointznest');
 
-        const hotels = db.collection('hotels');
-        const indexes = await hotels.indexes();
-        console.log('Current Indexes on hotels:', JSON.stringify(indexes, null, 2));
-
-        // Find and drop any index that uses hotel_id
-        for (const idx of indexes) {
-            if (idx.key.hotel_id) {
-                console.log(`Found index on hotel_id: ${idx.name}. Dropping...`);
-                try {
-                    await hotels.dropIndex(idx.name);
-                    console.log(`Dropped ${idx.name}`);
-                } catch (e) {
-                    console.error(`Failed to drop ${idx.name}:`, e);
-                }
-            }
+        // Ensure DB connection exists before accessing
+        if (!mongoose.connection.db) {
+            console.warn("⚠️ Database connection not ready yet.");
+            return;
         }
 
-        console.log('Diagnosis complete.');
+        // SELF-HEALING: Fix hotel_id index
+        try {
+            const db = mongoose.connection.db;
+            const hotels = db.collection('hotels');
+            const indexes = await hotels.indexes();
 
-    } catch (err) {
-        console.error('Error:', err);
-    } finally {
-        await mongoose.disconnect();
+            for (const idx of indexes) {
+                if (idx.key && idx.key.hotel_id) {
+                    console.log(
+                        `[Auto-Fix] Dropping existing index on hotel_id: ${idx.name}`
+                    );
+                    await hotels.dropIndex(idx.name);
+                    console.log(`[Auto-Fix] Dropped index: ${idx.name}`);
+                }
+            }
+        } catch (idxErr) {
+            console.warn(
+                "[Auto-Fix] Error checking/dropping indexes (may be fine):",
+                idxErr
+            );
+        }
+
+    } catch (err: any) {
+        console.error('❌ MongoDB Connection Error:', err.message);
+        process.exit(1);
     }
-}
+};
 
-diagnose();
+export default connectDB;

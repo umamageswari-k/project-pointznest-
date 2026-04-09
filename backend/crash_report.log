@@ -987,3 +987,694 @@ UNCAUGHT EXCEPTION: Error: listen EADDRINUSE: address already in use :::7000
     at node:internal/modules/cjs/loader:1893:10
     at Object.require.extensions.<computed> [as .ts] (C:\Users\umama\Pointznest\backend\node_modules\ts-node\src\index.ts:1621:12)
     at Module.load (node:internal/modules/cjs/loader:1481:32)
+UNCAUGHT EXCEPTION: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\express\lib\application.js:635:24)
+    at Object.<anonymous> (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\src\index.ts:100:5)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+UNCAUGHT EXCEPTION: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\express\lib\application.js:635:24)
+    at Object.<anonymous> (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\src\index.ts:100:5)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+UNCAUGHT EXCEPTION: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\express\lib\application.js:635:24)
+    at Object.<anonymous> (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\src\index.ts:100:5)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+UNCAUGHT EXCEPTION: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Function.listen (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\express\lib\application.js:635:24)
+    at Object.<anonymous> (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\src\index.ts:100:5)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+[96msrc/routes/auth.ts[0m:[93m3[0m:[93m20[0m - [91merror[0m[90m TS2305: [0mModule '"../models"' has no exported member 'Otp'.
+
+[7m3[0m import { Customer, Otp } from '../models';
+[7m [0m [91m                   ~~~[0m
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+UNCAUGHT EXCEPTION: TSError: ⨯ Unable to compile TypeScript:
+src/routes/auth.ts(3,20): error TS2305: Module '"../models"' has no exported member 'Otp'.
+
+    at createTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1839:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Varshini M\OneDrive\Desktop\Pointznest\Pointznest final\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)

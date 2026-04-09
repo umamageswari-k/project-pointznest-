@@ -12,14 +12,20 @@ export interface IMenuItem extends Document {
 }
 
 const MenuSchema: Schema = new Schema({
-    hotel_id: { type: Schema.Types.ObjectId, ref: 'Hotel', required: true }, // Links to the Hotel Owner
+    hotel_id: { type: Schema.Types.ObjectId, ref: 'Hotel', required: true },
     name: { type: String, required: true },
     description: { type: String, required: true },
     price: { type: Number, required: true },
-    category: { type: String, required: true, enum: ['Starters', 'Main Course', 'Desserts & Beverages'] },
+    category: {
+        type: String,
+        required: true,
+        enum: ['Starters', 'Main Course', 'Desserts & Beverages']
+    },
     is_available: { type: Boolean, default: true },
     image_url: { type: String },
     created_at: { type: Date, default: Date.now },
 }, { collection: 'menu' });
 
-export const Menu = mongoose.model<IMenuItem>('Menu', MenuSchema);
+export const Menu =
+    mongoose.models.Menu ||
+    mongoose.model<IMenuItem>('Menu', MenuSchema);

@@ -77,6 +77,7 @@ router.post("/login", async (req: Request, res: Response) => {
                 customer_id: customer._id, // Using Mongo ID as customer_id for now if not explicit
                 username: customer.username,
                 email: customer.email,
+                points: customer.points || 0
             },
         });
     } catch (err: any) {
@@ -174,6 +175,29 @@ router.post("/reset-password", async (req: Request, res: Response) => {
 
         res.json({ message: "Password reset successfully" });
 
+    } catch (err: any) {
+        res.status(500).json({ error: err.message });
+    }
+});
+
+// ✅ DIRECT RESET PASSWORD (NO OTP)
+router.post("/direct-reset-password", async (req: Request, res: Response) => {
+    const { email, newPassword } = req.body;
+
+    if (!email || !newPassword) {
+        return res.status(400).json({ message: "Email and new password are required" });
+    }
+
+    try {
+        const customer = await Customer.findOne({ email });
+        if (!customer) {
+            return res.status(404).json({ message: "Customer not found" });
+        }
+
+        const hashedPassword = await bcrypt.hash(newPassword, 10);
+        await Customer.findOneAndUpdate({ email }, { password: hashedPassword });
+
+        res.json({ message: "Password reset successfully" });
     } catch (err: any) {
         res.status(500).json({ error: err.message });
     }

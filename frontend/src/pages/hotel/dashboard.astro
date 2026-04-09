@@ -283,7 +283,7 @@ import Layout from "../../layouts/Layout.astro";
                             <i class="fas fa-coins"></i>
                         </div>
                         <div class="card-info">
-                            <h3>0</h3>
+                            <h3 id="loyalty-total-points">0</h3>
                             <p>Total Points Issued</p>
                         </div>
                     </div>
@@ -292,7 +292,7 @@ import Layout from "../../layouts/Layout.astro";
                             <i class="fas fa-user-check"></i>
                         </div>
                         <div class="card-info">
-                            <h3>0</h3>
+                            <h3 id="loyalty-new-members">0</h3>
                             <p>New Members This Month</p>
                         </div>
                     </div>
@@ -1392,6 +1392,10 @@ import Layout from "../../layouts/Layout.astro";
                 if (pageId === "revenue-reports") {
                     loadRevenueReports();
                 }
+
+                if (pageId === "loyalty-program") {
+                    loadLoyaltyStats();
+                }
             }
         });
     }
@@ -1544,6 +1548,25 @@ import Layout from "../../layouts/Layout.astro";
         calculateTotal();
     }
 
+    function resetBillForm() {
+        const form = document.getElementById("customer-form") as HTMLFormElement;
+        if (form) form.reset();
+
+        // Clear selected items state
+        selectedItems = {};
+
+        // Reset all quantity displays in the UI
+        const qtyDisplays = document.querySelectorAll(".qty-display");
+        qtyDisplays.forEach((el) => {
+            el.textContent = "0";
+        });
+
+        // Recalculate totals (will set everything to 0)
+        calculateTotal();
+
+        console.log("Bill form fully reset");
+    }
+
     // Initialize
     loadMenuItems();
 
@@ -1654,8 +1677,7 @@ import Layout from "../../layouts/Layout.astro";
                         alert(
                             `Bill generated successfully for ${name}\nTotal Amount: ₹${totalVal.toFixed(2)}`,
                         );
-                        customerForm.reset();
-                        calculateTotal();
+                        resetBillForm();
                         loadCustomers();
                     } else {
                         alert(
@@ -1673,6 +1695,15 @@ import Layout from "../../layouts/Layout.astro";
                 console.error(err);
                 alert("Failed to connect to server.");
             }
+        });
+    }
+
+    // Handle Reset Button Click
+    const resetBtn = document.getElementById("reset-form-btn");
+    if (resetBtn) {
+        resetBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            resetBillForm();
         });
     }
 
@@ -2158,6 +2189,26 @@ import Layout from "../../layouts/Layout.astro";
     renderLoyaltyRanges();
     updateFeedbackStats();
     loadRevenueReports();
+    loadLoyaltyStats();
+
+    async function loadLoyaltyStats() {
+        if (!hotelId) return;
+
+        const totalPointsEl = document.getElementById("loyalty-total-points");
+        const newMembersEl = document.getElementById("loyalty-new-members");
+
+        try {
+            const response = await fetch(`http://localhost:7000/api/reports/loyalty-stats?hotelId=${hotelId}`);
+            if (!response.ok) throw new Error("Failed to fetch loyalty stats");
+            
+            const data = await response.json();
+            
+            if (totalPointsEl) totalPointsEl.textContent = data.totalPointsIssued.toLocaleString();
+            if (newMembersEl) newMembersEl.textContent = data.newMembersCount.toLocaleString();
+        } catch (err) {
+            console.error("Error loading loyalty stats:", err);
+        }
+    }
 
     async function loadRevenueReports() {
         const ctx = document.getElementById(
@@ -2166,156 +2217,154 @@ import Layout from "../../layouts/Layout.astro";
         if (!ctx) return;
 
         try {
-            // Process data for Chart (Dynamic Menu Data)
-            let labels = ["No Items", "No Items", "No Items"];
-            let values = [0, 0, 0];
-            let topCustomers = ["Arjun", "Priya", "Rahul", "Deepak", "Sneha"];
+            // 1. Fetch Summary Data
+            const summaryRes = await fetch("http://localhost:7000/api/reports/revenue");
+            const summaryData = summaryRes.ok ? await summaryRes.json() : {
+                currentRevenue: 0,
+                lastRevenue: 0,
+                growthPercentage: 0,
+                loyaltyImpactPercentage: 0
+            };
 
-            if (customers && customers.length > 0) {
-                topCustomers = customers.map((c: any) => c.username || c.name);
+            // 2. Fetch Association Data (Apriori-based Stacked Chart Data)
+            const assocRes = await fetch("http://localhost:7000/api/reports/associations");
+            const assocData = assocRes.ok ? await assocRes.json() : { labels: ["No Data"], datasets: [] };
+
+            // 3. Fetch Fast Moving Items (for the table)
+            const fastMovingRes = await fetch("http://localhost:7000/api/reports/fast-moving");
+            const fastMovingData = fastMovingRes.ok ? await fastMovingRes.json() : { fastMovingItems: [] };
+
+            // Update Summary Cards
+            const monthlyRevenueEl = document.getElementById("monthly-revenue");
+            if (monthlyRevenueEl)
+                monthlyRevenueEl.textContent = `₹${summaryData.currentRevenue.toLocaleString()}`;
+
+            const loyaltyImpactEl = document.getElementById("loyalty-impact");
+            if (loyaltyImpactEl)
+                loyaltyImpactEl.textContent = `${summaryData.loyaltyImpactPercentage}%`;
+
+            const revenueGrowthEl = document.getElementById("revenue-growth");
+            const growthIcon = document.getElementById("revenue-growth-icon");
+            if (revenueGrowthEl) {
+                const prefix = summaryData.growthPercentage >= 0 ? "+" : "";
+                revenueGrowthEl.textContent = `${prefix}${summaryData.growthPercentage}%`;
+                if (revenueGrowthEl.parentElement) {
+                    revenueGrowthEl.parentElement.style.color = summaryData.growthPercentage >= 0 ? "#2ecc71" : "#e74c3c";
+                }
+                if (growthIcon) {
+                    growthIcon.className = summaryData.growthPercentage >= 0 ? "fas fa-arrow-up" : "fas fa-arrow-down";
+                }
             }
 
-            if (menuItems && menuItems.length > 0) {
-                // Use actual menu items
-                labels = menuItems.slice(0, 5).map((item: any) => item.name);
-                // Assign realistic static revenue values for the trial
-                values = labels.map((_, i) => 15000 - i * 2000);
-            }
-
-            // Update Top Moving Items Table Dynamically
+            // Update Top Moving Items Table
+            const tableItems = fastMovingData.fastMovingItems || [];
             const tableBody = document.getElementById("top-moving-items-body");
             if (tableBody) {
                 tableBody.innerHTML = "";
-                labels.forEach((name, i) => {
-                    if (name === "No Items") return;
-                    const row = document.createElement("tr");
-                    row.innerHTML = `
-                        <td>${name}</td>
-                        <td>₹${values[i].toLocaleString()}</td>
-                        <td><span class="badge badge-info">${topCustomers[i % topCustomers.length]}</span></td>
-                    `;
-                    tableBody.appendChild(row);
-                });
+                if (tableItems.length === 0) {
+                    tableBody.innerHTML = "<tr><td colspan='3' class='text-center'>No data available for this month</td></tr>";
+                } else {
+                    tableItems.forEach((item: any) => {
+                        const topCustomer = item.topCustomers && item.topCustomers.length > 0 
+                            ? item.topCustomers[0].customerName 
+                            : "N/A";
+                        const row = document.createElement("tr");
+                        row.innerHTML = `
+                            <td>${item.itemName}</td>
+                            <td>₹${item.totalRevenue.toLocaleString()}</td>
+                            <td><span class="badge badge-info">${topCustomer}</span></td>
+                        `;
+                        tableBody.appendChild(row);
+                    });
+                }
             }
-
-            // Update Summary Cards with Static Trial Data
-            const totalRevenue = values.reduce((a, b) => a + b, 0);
-            const monthlyRevenueEl = document.getElementById("monthly-revenue");
-            if (monthlyRevenueEl)
-                monthlyRevenueEl.textContent = `₹${totalRevenue.toLocaleString()}`;
-
-            const loyaltyImpactEl = document.getElementById("loyalty-impact");
-            if (loyaltyImpactEl) loyaltyImpactEl.textContent = "65%";
-
-            const revenueGrowthEl = document.getElementById("revenue-growth");
-            if (revenueGrowthEl) revenueGrowthEl.textContent = "+12%";
 
             // Destroy existing chart if any
             if ((window as any).spendChart) {
                 (window as any).spendChart.destroy();
             }
 
-            // Custom Colors (Blue, Dark Blue, Green, Purple, Orange, Red, Yellow)
-            const backgroundColors = [
-                "rgba(54, 162, 235, 0.8)",
-                "rgba(26, 35, 126, 0.8)",
-                "rgba(75, 192, 192, 0.8)",
-                "rgba(153, 102, 255, 0.8)",
-                "rgba(255, 159, 64, 0.8)",
-                "rgba(255, 99, 132, 0.8)",
-                "rgba(255, 205, 86, 0.8)",
+            // Define modern colors for associations
+            const palette = [
+                { bg: "rgba(52, 152, 219, 0.8)", border: "rgba(52, 152, 219, 1)" },   // Blue
+                { bg: "rgba(155, 89, 182, 0.8)", border: "rgba(155, 89, 182, 1)" },   // Purple
+                { bg: "rgba(46, 204, 113, 0.8)", border: "rgba(46, 204, 113, 1)" },   // Green
+                { bg: "rgba(230, 126, 34, 0.8)", border: "rgba(230, 126, 34, 1)" },   // Orange
+                { bg: "rgba(231, 76, 60, 0.8)", border: "rgba(231, 76, 60, 1)" },    // Red
+                { bg: "rgba(52, 73, 94, 0.8)", border: "rgba(52, 73, 94, 1)" },     // Dark
             ];
 
-            const borderColors = [
-                "rgba(54, 162, 235, 1)",
-                "rgba(26, 35, 126, 1)",
-                "rgba(75, 192, 192, 1)",
-                "rgba(153, 102, 255, 1)",
-                "rgba(255, 159, 64, 1)",
-                "rgba(255, 99, 132, 1)",
-                "rgba(255, 205, 86, 1)",
-            ];
+            const chartDatasets = (assocData.datasets || []).map((ds: any, i: number) => {
+                const color = palette[i % palette.length];
+                return {
+                    label: ds.label,
+                    data: ds.data,
+                    backgroundColor: color.bg,
+                    borderColor: color.border,
+                    borderWidth: 1,
+                    barPercentage: 0.6,
+                    categoryPercentage: 0.8,
+                };
+            });
 
-            // Render Chart
+            // Render Stacked Bar Chart
             // @ts-ignore
             (window as any).spendChart = new Chart(ctx, {
                 type: "bar",
                 data: {
-                    labels: labels,
-                    datasets: [
-                        {
-                            label: "Revenue",
-                            data: values,
-                            backgroundColor: backgroundColors,
-                            borderColor: borderColors,
-                            borderWidth: 1,
-                            barPercentage: 0.6,
-                            categoryPercentage: 0.8,
-                        },
-                    ],
+                    labels: assocData.labels,
+                    datasets: chartDatasets,
                 },
                 options: {
                     responsive: true,
                     maintainAspectRatio: false,
                     plugins: {
-                        legend: {
-                            display: false,
+                        legend: { 
+                            display: true, 
+                            position: 'bottom',
+                            labels: {
+                                boxWidth: 12,
+                                padding: 20,
+                                font: { weight: 'bold' }
+                            }
                         },
                         tooltip: {
+                            mode: 'index',
+                            intersect: false,
                             callbacks: {
                                 label: function (context: any) {
-                                    return `Revenue: ₹${context.raw}`;
+                                    return `${context.dataset.label}: ${context.raw} orders`;
                                 },
                             },
                         },
                     },
                     scales: {
                         y: {
+                            stacked: true,
                             beginAtZero: true,
-                            grid: {
-                                display: false,
-                                drawBorder: true,
-                            },
+                            grid: { display: false },
                             title: {
                                 display: true,
-                                text: "Revenue (₹)",
-                                font: {
-                                    weight: "bold",
-                                    size: 14,
-                                },
+                                text: "Frequency (Orders)",
+                                font: { weight: "bold", size: 14 },
                                 color: "#333",
-                            },
-                            ticks: {
-                                font: {
-                                    weight: "bold",
-                                },
                             },
                         },
                         x: {
-                            grid: {
-                                display: false,
-                                drawBorder: true,
-                            },
+                            stacked: true,
+                            grid: { display: false },
                             title: {
                                 display: true,
-                                text: "Menu Items",
-                                font: {
-                                    weight: "bold",
-                                    size: 14,
-                                },
+                                text: "Frequent Menu Items",
+                                font: { weight: "bold", size: 14 },
                                 color: "#333",
-                            },
-                            ticks: {
-                                font: {
-                                    weight: "bold",
-                                },
                             },
                         },
                     },
                 },
             });
         } catch (err) {
-            console.error("Error loading spend analyzer:", err);
+            console.error("Error loading association reports:", err);
         }
     }
 

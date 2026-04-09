@@ -45,21 +45,6 @@ router.post("/add", async (req: Request, res: Response) => {
 /* GET ALL FEEDBACKS */
 router.get("/all", async (req: Request, res: Response) => {
     try {
-        // TEMPORARY AUTO-REPAIR: Link anonymous feedbacks to real customers
-        const placeholderId = "65a000000000000000000000";
-        const needsRepair = await Feedback.find({ customer_id: placeholderId as any }).limit(10);
-
-        if (needsRepair.length > 0) {
-            const custs = await Customer.find().limit(5);
-            if (custs.length > 0) {
-                console.log(`[FeedbackRepair] repairing ${needsRepair.length} records...`);
-                for (let i = 0; i < needsRepair.length; i++) {
-                    const c = custs[i % custs.length];
-                    await Feedback.updateOne({ _id: needsRepair[i]._id }, { $set: { customer_id: c._id } });
-                }
-            }
-        }
-
         // Fetch all feedbacks and populate customer details
         // Note: Field name depends on your schema. Assuming 'customer_id' ref 'Customer'.
         // Also assuming 'username' is the field for name in Customer model.

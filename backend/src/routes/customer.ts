@@ -63,4 +63,17 @@ router.get("/all", async (req: Request, res: Response) => {
     }
 });
 
+/* GET SINGLE CUSTOMER */
+router.get("/:id", async (req: Request, res: Response) => {
+    try {
+        const customer = await Customer.findById(req.params.id);
+        if (!customer) {
+            return res.status(404).json({ message: "Customer not found" });
+        }
+        res.json(customer);
+    } catch (err: any) {
+        res.status(500).json({ error: err.message });
+    }
+});
+
 export default router;

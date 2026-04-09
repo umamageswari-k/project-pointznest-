@@ -1,4 +1,5 @@
 // server.js - UPDATED
+const { getFrequentItems, getFrequentCustomers } = require("./algorithms/apriori");
 const express = require("express");
 const cors = require("cors");
 const bodyParser = require("body-parser");
@@ -52,6 +53,28 @@ app.get("/api/health", (req, res) => {
       });
     }
   });
+});
+
+app.get("/api/monthly-report", async (req, res) => {
+
+    // Example transaction data (later we connect to DB)
+    const transactions = [
+        { customer: "Customer A", items: ["Pizza", "Burger"] },
+        { customer: "Customer B", items: ["Pizza"] },
+        { customer: "Customer C", items: ["Pizza", "Fries"] },
+        { customer: "Customer A", items: ["Pizza"] }
+    ];
+
+    // Convert items only for Apriori
+    const itemTransactions = transactions.map(t => t.items);
+
+    const frequentItems = getFrequentItems(itemTransactions, 2);
+    const frequentCustomers = getFrequentCustomers(transactions, 2);
+
+    res.json({
+        fastMovingItems: frequentItems,
+        loyalCustomers: frequentCustomers
+    });
 });
 
 // Test database endpoint

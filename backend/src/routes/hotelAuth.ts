@@ -78,4 +78,27 @@ router.post("/hotel-login", async (req: Request, res: Response) => {
     }
 });
 
+// ✅ HOTEL DIRECT RESET PASSWORD (NO OTP)
+router.post("/hotel-direct-reset-password", async (req: Request, res: Response) => {
+    const { email, newPassword } = req.body;
+
+    if (!email || !newPassword) {
+        return res.status(400).json({ message: "Email and new password are required" });
+    }
+
+    try {
+        const hotel = await Hotel.findOne({ email });
+        if (!hotel) {
+            return res.status(404).json({ message: "Hotel owner not found" });
+        }
+
+        const hashedPassword = await bcrypt.hash(newPassword, 10);
+        await Hotel.findOneAndUpdate({ email }, { password: hashedPassword });
+
+        res.json({ message: "Password reset successfully" });
+    } catch (err: any) {
+        res.status(500).json({ error: err.message });
+    }
+});
+
 export default router;

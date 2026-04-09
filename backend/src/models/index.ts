@@ -1,5 +1,9 @@
 import mongoose, { Schema, Document } from 'mongoose';
 
+/* ===========================
+   CUSTOMER MODEL
+=========================== */
+
 export interface ICustomer extends Document {
     customer_id: string;
     username: string;
@@ -11,7 +15,7 @@ export interface ICustomer extends Document {
 }
 
 const CustomerSchema: Schema = new Schema({
-    customer_id: { type: String, unique: true, sparse: true, default: null },
+    customer_id: { type: String, unique: true, sparse: true },
     username: { type: String, required: true },
     email: { type: String, required: false, unique: true, sparse: true },
     phone: { type: String, required: true },
@@ -20,11 +24,18 @@ const CustomerSchema: Schema = new Schema({
     created_at: { type: Date, default: Date.now },
 });
 
-export const Customer = mongoose.model<ICustomer>('Customer', CustomerSchema);
+export const Customer =
+    mongoose.models.Customer ||
+    mongoose.model<ICustomer>('Customer', CustomerSchema);
+
+
+/* ===========================
+   HOTEL MODEL
+=========================== */
 
 export interface IHotel extends Document {
     hotel_id: string;
-    name: string; // Hotel Name
+    name: string;
     owner_name: string;
     age: number;
     gender: string;
@@ -37,7 +48,7 @@ export interface IHotel extends Document {
 }
 
 const HotelSchema: Schema = new Schema({
-    hotel_id: { type: String, unique: true, sparse: true, default: null },
+    hotel_id: { type: String, unique: true, sparse: true },
     name: { type: String, required: true },
     owner_name: { type: String, required: true },
     age: { type: Number, required: true },
@@ -50,7 +61,14 @@ const HotelSchema: Schema = new Schema({
     created_at: { type: Date, default: Date.now },
 });
 
-export const Hotel = mongoose.model<IHotel>('Hotel', HotelSchema);
+export const Hotel =
+    mongoose.models.Hotel ||
+    mongoose.model<IHotel>('Hotel', HotelSchema);
+
+
+/* ===========================
+   FEEDBACK MODEL
+=========================== */
 
 export interface IFeedback extends Document {
     customer_id: mongoose.Types.ObjectId;
@@ -63,14 +81,21 @@ export interface IFeedback extends Document {
 
 const FeedbackSchema: Schema = new Schema({
     customer_id: { type: Schema.Types.ObjectId, ref: 'Customer', required: true },
-    hotel_id: { type: Schema.Types.ObjectId, ref: 'Hotel', required: false }, // Optional for legacy
+    hotel_id: { type: Schema.Types.ObjectId, ref: 'Hotel', required: false },
     rating: { type: Number, required: true, min: 1, max: 5 },
     comment: { type: String },
     feedback_date: { type: Date, default: Date.now },
     created_at: { type: Date, default: Date.now },
 });
 
-export const Feedback = mongoose.model<IFeedback>('Feedback', FeedbackSchema);
+export const Feedback =
+    mongoose.models.Feedback ||
+    mongoose.model<IFeedback>('Feedback', FeedbackSchema);
+
+
+/* ===========================
+   VISIT MODEL
+=========================== */
 
 export interface IVisit extends Document {
     customer_id: mongoose.Types.ObjectId;
@@ -116,6 +141,14 @@ const VisitSchema: Schema = new Schema({
     created_at: { type: Date, default: Date.now },
 });
 
-export const Visit = mongoose.model<IVisit>('Visit', VisitSchema);
+export const Visit =
+    mongoose.models.Visit ||
+    mongoose.model<IVisit>('Visit', VisitSchema);
 
-export * from './Otp';
+
+/* ===========================
+   OTP MODEL EXPORT (FIX)
+=========================== */
+
+import Otp from './Otp';
+export { Otp };

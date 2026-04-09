@@ -307,6 +307,7 @@ import Layout from "../layouts/Layout.astro";
                 hotelSelect.innerHTML =
                     '<option value="">Select a hotel</option>';
                 hotels.forEach((hotel: any) => {
+                    if (hotel.name === "Debug Hotel" || hotel.name === "Green Park") return; // exclude options per user request
                     const option = document.createElement("option");
                     option.value = hotel._id; // Using MongoDB _id
                     option.textContent = hotel.name;
@@ -400,6 +401,21 @@ import Layout from "../layouts/Layout.astro";
             }
 
             try {
+                // Get customer from localStorage
+                const customerStr = localStorage.getItem("customer");
+                if (!customerStr) {
+                    alert("Please log in to submit feedback.");
+                    window.location.href = "/auth/customer-login";
+                    return;
+                }
+                const customer = JSON.parse(customerStr);
+                const customerId = customer.customer_id || customer._id;
+
+                if (!customerId) {
+                    alert("User session invalid. Please log in again.");
+                    return;
+                }
+
                 // Submit to backend
                 const response = await fetch(
                     "http://localhost:7000/api/feedback/add",
@@ -410,7 +426,7 @@ import Layout from "../layouts/Layout.astro";
                             rating: parseInt(rating),
                             comment: comments,
                             hotel_id: hotelId,
-                            customer_id: "65a000000000000000000000", // Mock/Placeholder until auth is fully linked
+                            customer_id: customerId,
                         }),
                     },
                 );

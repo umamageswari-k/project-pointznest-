@@ -377,17 +377,47 @@ import Layout from "../../layouts/Layout.astro";
     const redeemModal = document.getElementById("redeem-modal");
     const closeModalButtons = document.querySelectorAll(".close-modal");
     const visitForm = document.getElementById("visit-form");
-    // const addVisitBtn = document.getElementById('add-visit-btn'); // Doesn't exist in markup above?
-    const giveFeedbackBtn = document.getElementById("give-feedback-btn"); // Renamed/New
+    const giveFeedbackBtn = document.getElementById("give-feedback-btn");
 
     function updatePointsDisplay() {
         if (pointsValueElement)
             pointsValueElement.textContent = userPoints.toLocaleString();
     }
 
+    // Fetch actual customer data
+    async function fetchCustomerData() {
+        const customerData = localStorage.getItem("customer");
+        if (!customerData) {
+            console.log("No customer logged in");
+            return;
+        }
+
+        try {
+            const customer = JSON.parse(customerData);
+            const customerId = customer.customer_id || customer.id || customer._id;
+
+            if (!customerId) return;
+
+            const response = await fetch(`http://localhost:7000/api/customer/${customerId}`);
+            if (response.ok) {
+                const updatedCustomer = await response.json();
+                userPoints = updatedCustomer.points || 0;
+                updatePointsDisplay();
+                
+                // Update local storage with latest data
+                localStorage.setItem("customer", JSON.stringify({
+                    ...customer,
+                    points: userPoints
+                }));
+            }
+        } catch (err) {
+            console.error("Error fetching customer data:", err);
+        }
+    }
+
     if (giveFeedbackBtn) {
         giveFeedbackBtn.addEventListener("click", () => {
-            window.location.href = "/feedback"; // Changed from feedback.html
+            window.location.href = "/feedback";
         });
     }
 
@@ -408,6 +438,14 @@ import Layout from "../../layouts/Layout.astro";
         }
     });
 
-    // TODO: Add actual API integration for data
+    // Initial load
+    const initialCustomer = localStorage.getItem("customer");
+    if (initialCustomer) {
+        const customer = JSON.parse(initialCustomer);
+        userPoints = customer.points || 0;
+        updatePointsDisplay();
+    }
+
+    fetchCustomerData();
     console.log("Customer Dashboard Loaded");
 </script>

@@ -410,7 +410,7 @@ import Layout from "../../layouts/Layout.astro";
             try {
                 // Corrected endpoint: /api/hotelAuth/hotel-register
                 const response = await fetch(
-                    "http://localhost:7000/api/hotelAuth/hotel-register",
+                    "/api/hotelAuth/hotel-register",
                     {
                         method: "POST",
                         headers: { "Content-Type": "application/json" },
@@ -453,3 +453,4 @@ import Layout from "../../layouts/Layout.astro";
         });
     });
 </script>
+

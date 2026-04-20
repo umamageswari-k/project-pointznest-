@@ -293,7 +293,7 @@ import Layout from "../../layouts/Layout.astro";
 
             try {
                 const response = await fetch(
-                    "http://localhost:7000/api/auth/register",
+                    "/api/auth/register",
                     {
                         method: "POST",
                         headers: { "Content-Type": "application/json" },
@@ -340,3 +340,4 @@ import Layout from "../../layouts/Layout.astro";
         });
     });
 </script>
+

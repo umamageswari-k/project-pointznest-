@@ -311,7 +311,7 @@ import Layout from "../../layouts/Layout.astro";
                 // PROCEEDING with assumption to use /api/auth/hotel-login for now and fail gracefully if not found.
 
                 const response = await fetch(
-                    "http://localhost:7000/api/hotelAuth/hotel-login",
+                    "/api/hotelAuth/hotel-login",
                     {
                         method: "POST",
                         headers: { "Content-Type": "application/json" },
@@ -357,3 +357,4 @@ import Layout from "../../layouts/Layout.astro";
         });
     });
 </script>
+

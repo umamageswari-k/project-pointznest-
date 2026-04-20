@@ -2,11 +2,14 @@
     "name": "pointznest-root",
     "version": "1.0.0",
     "description": "PointzNest Monorepo Root",
+    "workspaces": ["frontend", "server"],
     "scripts": {
-        "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+        "install:all": "npm install",
         "dev:frontend": "cd frontend && npm run dev",
-        "dev:backend": "cd backend && npm run dev",
-        "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+        "dev:backend": "cd server && npm run dev",
+        "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+        "build": "cd frontend && npm run build",
+        "vercel-build": "cd frontend && npm run build"
     },
     "devDependencies": {
         "concurrently": "^8.2.2"
@@ -38,7 +41,8 @@
         "wrap-ansi": "^7.0.0",
         "y18n": "^5.0.8",
         "yargs": "^17.7.2",
-        "yargs-parser": "^21.1.1"
+        "yargs-parser": "^21.1.1",
+        "serverless-http": "^3.0.0"
     },
     "repository": {
         "type": "git",
